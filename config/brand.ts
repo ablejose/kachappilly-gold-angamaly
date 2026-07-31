@@ -2,19 +2,19 @@ import type { BrandConfig } from "@/types/brand";
 
 /**
  * SINGLE SOURCE OF TRUTH.
- * Generated for Kachappilly Gold (Angamaly). Edit ONLY this file to rebrand.
+ * Edit ONLY this file to rebrand for a different jewellery business.
  */
 export const BRAND: BrandConfig = {
   businessName: "Kachappilly Gold",
-  tagline: "Timeless Gold, Diamond & Silver Jewellery in Angamaly",
+  tagline: "Your Trusted Jewellery Store in Angamaly",
   description:
-    "Kachappilly Gold is Angamaly's trusted destination for gold, diamond and silver jewellery. Rooted in the heart of Angamaly, we bring timeless craftsmanship to every celebration.",
+    "Kachappilly Gold is Angamaly's trusted destination for gold, diamond, and silver jewellery. Serving Angamaly and surrounding areas with timeless craftsmanship and elegant designs for every celebration.",
 
   logo: "/icons/logo.svg",
   favicon: "/favicon.ico",
 
   heroVideo:
-    "https://res.cloudinary.com/fylz5e3j/video/upload/v1782936959/VN20260702_013328_tbexfn.mp4",
+    "https://res.cloudinary.com/apvcphao/video/upload/v1785387729/VN20260702_013328_tbexfn.mp4",
 
   storyVideos: [
     {
@@ -22,7 +22,7 @@ export const BRAND: BrandConfig = {
       description:
         "അണിയാൻ തീരെ ഭാരമില്ലാത്ത, എന്നാൽ കണ്ണഞ്ചിപ്പിക്കുന്ന ഡിസൈനുകൾ. നിങ്ങളുടെ ഓരോ സാധാരണ ദിവസത്തെയും മനോഹരമാക്കാൻ ഇവ മതിയാകും.",
       video:
-        "https://res.cloudinary.com/fylz5e3j/video/upload/v1782936959/VN20260702_013328_tbexfn.mp4",
+        "https://res.cloudinary.com/apvcphao/video/upload/v1785387729/VN20260702_013328_tbexfn.mp4",
       segments: { startAt: 0, loopEnd: 8 },
     },
     {
@@ -30,24 +30,24 @@ export const BRAND: BrandConfig = {
       description:
         "ഓരോ ആഭരണവും ഓരോ കലാരൂപമാണ്. അതിസൂക്ഷ്മമായി, തികഞ്ഞ പൂർണ്ണതയോടെ രൂപപ്പെടുത്തിയെടുത്തവ. നിങ്ങളുടെ സ്വപ്നങ്ങൾക്ക് സ്വർണ്ണത്തിൽ ജീവൻ വയ്ക്കുമ്പോൾ.",
       video:
-        "https://res.cloudinary.com/fylz5e3j/video/upload/v1782936959/VN20260702_013328_tbexfn.mp4",
+        "https://res.cloudinary.com/apvcphao/video/upload/v1785387729/VN20260702_013328_tbexfn.mp4",
       segments: { startAt: 32, loopEnd: 40 },
     },
     {
       quote: "അങ്കമാലിയുടെ ഹൃദയത്തിൽ നിന്ന്.",
       description:
-        "ഈ നാടിന്റെ പൈതൃകവും പുതുമയും ഒത്തുചേരുന്ന ആഭരണങ്ങൾ. തലമുറകളായി നിങ്ങൾ നൽകുന്ന വിശ്വാസത്തിന് സ്വർണ്ണത്തേക്കാൾ തിളക്കമുണ്ട്.",
+        "ഈ നാടിൻ്റെ പൈതൃകവും പുതുമയും ഒത്തുചേരുന്ന ആഭരണങ്ങൾ. തലമുറകളായി നിങ്ങൾ നൽകുന്ന വിശ്വാസത്തിന് സ്വർണ്ണത്തേക്കാൾ തിളക്കമുണ്ട്.",
       video:
-        "https://res.cloudinary.com/fylz5e3j/video/upload/v1782936959/VN20260702_013328_tbexfn.mp4",
+        "https://res.cloudinary.com/apvcphao/video/upload/v1785387729/VN20260702_013328_tbexfn.mp4",
       segments: { startAt: 16, loopEnd: 24 },
     },
   ],
 
   storeImages: [
-    "/images/store1.webp",
-    "/images/store2.webp",
-    "/images/store3.webp",
-    "/images/store4.webp",
+    "https://res.cloudinary.com/apvcphao/image/fetch/f_webp,q_80/https%3A%2F%2Flh3.googleusercontent.com%2Fgps-cs-s%2FAHRPTWm8xvdzX6l0MfIp5QSGDh0ohN-6Fy-WNQT4C3Rk8YAMvHlNoLS013kDFF1bV8mgQlmLVTLaAifwnnuuGibQzmLoVt8TNxFlNsJLiieQN6Rg9XSxUOYE8masXobzPmhaBKfVhm_LHQO281Y%3Dw1440-h1440-k-no",
+    "https://res.cloudinary.com/apvcphao/image/fetch/f_webp,q_80/https%3A%2F%2Flh3.googleusercontent.com%2Fgps-cs-s%2FAHRPTWmZk5YJmzdToZm1WTyvHShe-te74B2brkOzCcdXF7pgLii_wPTAUG0Ly_GYhw8xKadorcT8tRgGTKYwRcUsAvDIdCF_pKJmUjUK22CKRBfLZw-PImx8jzEkyoMXkhDlty4b2Gc%3Dw2188-h2063-k-no",
+    "https://res.cloudinary.com/apvcphao/image/fetch/f_webp,q_80/https%3A%2F%2Flh3.googleusercontent.com%2Fgps-cs-s%2FAHRPTWn1GBx3MVmZ2U6p7-NhttWDGUZoO3DKYZ6TonlXHpKAP5S61o1ibUQ6J5k49GhFFIU2-vKuGgR_7Y0vUIi14f205Kr25_Iv11AwWz9BCPrS1eAMCTznNOxVW38dhnRgs6br8DI5rRaAoByB%3Dw2268-h4032-k-no",
+    "https://res.cloudinary.com/apvcphao/image/fetch/f_webp,q_80/https%3A%2F%2Flh3.googleusercontent.com%2Fgps-cs-s%2FAHRPTWkwfkVEe-vTIEZXoEXVU_M-HZifq8KrRiyjol0NHVLfFRUGEW5Ki-pRLPtwvNPpImgUon3LEgydR_pXH-cYmD5vP3AuwW6czU2H8Au_lXxaS_pK53RV8bkOBwaHLILMl9yENcLikCyBNHHc%3Dw1170-h2080-k-no",
   ],
 
   address: "Palamattom shopping complex, behind Popular Times, Angamaly, Kerala 683572",
@@ -68,25 +68,24 @@ export const BRAND: BrandConfig = {
   facebook: "",
 
   seo: {
-    title: "Kachappilly Gold | Jewellery in Angamaly",
+    title: "Kachappilly Gold | Gold & Jewellery in Angamaly",
     description:
-      "Kachappilly Gold - gold, diamond and silver jewellery in Angamaly, Kerala. Timeless craftsmanship for every celebration.",
+      "Kachappilly Gold — your trusted jewellery store in Angamaly. Gold, diamond and silver jewellery for every occasion. Angamaly, Kerala.",
     keywords: [
       "Kachappilly Gold",
-      "jewellery Angamaly",
-      "gold jewellery Angamaly",
-      "diamond jewellery Angamaly",
-      "silver jewellery Angamaly",
-      "jewellery store Ernakulam",
-      "jewellery Kerala",
+    "jewellery Angamaly",
+    "gold jewellery Angamaly",
+    "diamond jewellery Angamaly",
+    "silver jewellery Angamaly",
+    "jewellery store Kerala",
     ],
     canonical: "https://kachappilly-gold-angamaly.vercel.app",
     ogImage:
-      "https://kachappilly-gold-angamaly.vercel.app/images/store1.webp",
+      "https://res.cloudinary.com/apvcphao/image/fetch/f_webp,q_80/https%3A%2F%2Flh3.googleusercontent.com%2Fgps-cs-s%2FAHRPTWm8xvdzX6l0MfIp5QSGDh0ohN-6Fy-WNQT4C3Rk8YAMvHlNoLS013kDFF1bV8mgQlmLVTLaAifwnnuuGibQzmLoVt8TNxFlNsJLiieQN6Rg9XSxUOYE8masXobzPmhaBKfVhm_LHQO281Y%3Dw1440-h1440-k-no",
   },
 
   faq: [],
 
   whatsappMessage:
-    "Hello Kachappilly Gold, I'd like to know more about your jewellery collections.",
+    "Hello Kachappilly Gold, I\'d like to know more about your jewellery collections.",
 };
